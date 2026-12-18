@@ -10,9 +10,16 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/codepage/)** | **[npm](https://www.npmjs.com/package/@stackline/codepage)** | **[Issues](https://github.com/alexandroit/stackline-codepage/issues)** | **[Repository](https://github.com/alexandroit/stackline-codepage)**
 
-**Current package version:** `1.0.2`
+**Current package version:** `1.0.3`
 
 ---
+
+## What's new in 1.0.3
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities.
 
 ## Why this package?
 
@@ -40,7 +47,7 @@ encodings.  The codepages map between characters and numbers.
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/codepage@1.0.2` |
+| Package | `@stackline/codepage@1.0.3` |
 | Supported Node.js | `>=0.8` |
 | Module entry | `cputils.js` (CommonJS) |
 | Runtime dependencies | 0 direct dependencies |
